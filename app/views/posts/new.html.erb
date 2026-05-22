@@ -1,0 +1,8 @@
+<h1>New Post</h1>
+
+<%= form_with model: @post do |post_form| %>
+  Body: <%= post_form.text_area :body %>
+  <button name="button" type="submit">
+    <strong>Create Post</strong>
+  </button>
+<% end %>

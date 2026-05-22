@@ -1,0 +1,16 @@
+<h1>Posts</h1>
+
+<div>
+  <% @posts.each do |post| %>
+    <div>
+        <%= @users.find(post.user_id).first_name %>
+        <%= @users.find(post.user_id).last_name %>
+    </div>
+    <div>
+        <%= post.body %>
+    </div>
+    <div>
+        <%= post.likes %>
+    </div>
+  <% end %>
+</div>
